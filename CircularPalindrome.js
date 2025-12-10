@@ -15,13 +15,7 @@ function isCircularPalindrome(word) {
         let backSlice  = word.slice(size - i, size);
         let combineWord =  backSlice + frontSlice;
 
-        console.log("front slice: %s, back slice: %s, combined word [%s]: %s", frontSlice, backSlice, i + 1, combineWord);
-
-        let isPalindrome = checkpalindrome(combineWord);
-
-        console.log("is palindrome: %s", isPalindrome);
-
-        if (isPalindrome) {
+        if (checkpalindrome(combineWord)) {
             return true;
         }
     }
@@ -36,7 +30,6 @@ function checkpalindrome(word) {
     for(let i = 0; i < size / 2; i++) {
         let head = word[i];
         let tail = word[size - 1 - i]
-        console.log("head: %s; tail: %s", head, tail);
 
         if (head != tail) {
             return false;
