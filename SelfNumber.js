@@ -4,11 +4,9 @@ function sumSelfNumber() {
     let sum = 0;
 
     for (let i = 1; i < 5000; i++) {
-        let isSelfNum = isSelfNumber(i);
-        console.log("number: %s (%s)", i, isSelfNum);
 
         //check if current number is self-number
-        if (isSelfNum) {
+        if (isSelfNumber(i)) {
             sum += i;   //add the number of self-number
         }
     }
