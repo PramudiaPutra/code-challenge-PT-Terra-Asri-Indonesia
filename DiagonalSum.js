@@ -1,5 +1,7 @@
 //Case 1: Unearthing the Philosopher's Stone
+
 function calculateDiagonalSum(gridSize) {
+
     let layerSize = (gridSize - 1) / 2;
     let cornerValue = 1;
     let totalSum = 1;

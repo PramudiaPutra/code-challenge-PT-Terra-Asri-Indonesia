@@ -12,10 +12,10 @@ function isCircularPalindrome(word) {
     for (let i = 0; i < size; i++) {
 
         let frontSlice = word.slice(0, size - i);
-        let backSlice  = word.slice(size - i, size);
-        let combineWord =  backSlice + frontSlice;
+        let backSlice = word.slice(size - i, size);
+        let combineWord = backSlice + frontSlice;
 
-        if (checkpalindrome(combineWord)) {
+        if (checkPalindrome(combineWord)) {
             return true;
         }
     }
@@ -23,13 +23,13 @@ function isCircularPalindrome(word) {
     return false;
 }
 
-function checkpalindrome(word) {
+function checkPalindrome(word) {
 
     let size = word.length;
 
     for(let i = 0; i < size / 2; i++) {
         let head = word[i];
-        let tail = word[size - 1 - i]
+        let tail = word[size - 1 - i];
 
         if (head != tail) {
             return false;
